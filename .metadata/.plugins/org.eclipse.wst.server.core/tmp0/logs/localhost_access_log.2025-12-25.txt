@@ -1,0 +1,6 @@
+127.0.0.1 - - [25/Dec/2025:23:35:23 -0500] "GET / HTTP/1.1" 404 688
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:23:35:23 -0500] "GET /Inventario_Ventas/login HTTP/1.1" 200 7556
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:23:35:24 -0500] "GET /favicon.ico HTTP/1.1" 404 699
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:23:35:28 -0500] "POST /Inventario_Ventas/login HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:23:35:28 -0500] "GET /Inventario_Ventas/dashboard HTTP/1.1" 200 28539
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:23:51:15 -0500] "GET /Inventario_Ventas/dashboard HTTP/1.1" 200 28539

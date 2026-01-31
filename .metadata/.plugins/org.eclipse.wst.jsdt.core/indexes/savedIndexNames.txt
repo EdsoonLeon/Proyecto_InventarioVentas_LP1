@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+978570976.index
+537621954.index
+2407457910.index
+1002596303.index
+3437275813.index
+2663711607.index

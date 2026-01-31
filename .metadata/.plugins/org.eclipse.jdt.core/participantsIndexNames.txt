@@ -1,0 +1,15 @@
+INDEX VERSION 1.134
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2682592386.index
+\Inventario_Ventas\src\main\java
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3304026760.index
+\Inventario_Ventas\src\main\java
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\311843312.index
+\Inventario_Ventas\src\main\java
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2760875107.index
+\Inventario_Ventas\src\main\java
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1373940364.index
+\Inventario_Ventas\src\main\java
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1922470995.index
+\Inventario_Ventas\src\main\java
+C:\Proyecto_InventarioVentas_LP1\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3342165601.index
+\Inventario_Ventas\src\main\java
